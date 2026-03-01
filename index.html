@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body onload="display()">
+    <table>
+        <thead>
+            <tr>
+                <th onclick="sortById()" ondblclick="sortByIdReverse()">Product Id</th>
+                <th onclick="sortByName()" ondblclick="sortByNameReverse()">Product Name</th>
+                <th onclick="sortByPrice()" ondblclick="sortByPriceReverse()">Price</th>
+                <th onclick="sortByQuantity()" ondblclick="sortByQuantityReverse()">Quantity</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="tableBody" >
+        </tbody>
+    </table>
+        <form id="productForm">
+        <input type="text" name="productId" id="productId" placeholder="Product Id" required>
+        <input type="text" name="productName" placeholder="Product Name" required>
+        <input type="number" name="price" placeholder="Price" step="0.01" required>
+        <input type="number" name="quantity" placeholder="Quantity" required>
+        <button type="submit" onclick="addProduct()">Add Product</button>
+    </form>
+
+    <script src="main.js"></script>
+</body>
+</html>
